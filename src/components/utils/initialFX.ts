@@ -7,7 +7,7 @@ export function initialFX() {
   if (lenis) {
     lenis.start();
   }
-  document.getElementsByTagName("main")[0].classList.add("main-active");
+  document.getElementsByTagName("main")[0]?.classList.add("main-active");
   gsap.to("body", {
     backgroundColor: "#0b080c",
     duration: 0.5,
@@ -77,8 +77,12 @@ export function initialFX() {
   var landingText4 = new TextSplitter(".landing-h2-1", TextProps);
   var landingText5 = new TextSplitter(".landing-h2-2", TextProps);
 
-  LoopText(landingText2, landingText3);
-  LoopText(landingText4, landingText5);
+  if (landingText2.chars.length && landingText3.chars.length) {
+    LoopText(landingText2, landingText3);
+  }
+  if (landingText4.chars.length && landingText5.chars.length) {
+    LoopText(landingText4, landingText5);
+  }
 }
 
 function LoopText(Text1: TextSplitter, Text2: TextSplitter) {
