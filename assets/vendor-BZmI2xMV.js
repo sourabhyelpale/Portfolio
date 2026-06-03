@@ -1,4 +1,4 @@
-import{r as e}from"./react-three-BdgxNMf0.js";
+import{r as e}from"./react-three-DfKy8nHE.js";
 /**
  * react-router v7.12.0
  *
