@@ -68,6 +68,16 @@ const Contact = () => {
                 {config.contact.email}
               </a>
             </p>
+            {config.contact.phone && (
+              <>
+                <h4>Phone</h4>
+                <p>
+                  <a href={`tel:${config.contact.phone.replace(/\s/g, "")}`} data-cursor="disable">
+                    {config.contact.phone}
+                  </a>
+                </p>
+              </>
+            )}
             <h4>Location</h4>
             <p>
               <span>{config.social.location}</span>
@@ -75,51 +85,25 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h4>Social</h4>
-            <a
-              href={config.contact.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href={config.contact.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Linkedin <MdArrowOutward />
-            </a>
-            <a
-              href={config.contact.twitter}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Twitter <MdArrowOutward />
-            </a>
-            <a
-              href={config.contact.facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Facebook <MdArrowOutward />
-            </a>
-            <a
-              href={config.contact.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
+            {[
+              ["Github", config.contact.github],
+              ["Linkedin", config.contact.linkedin],
+              ["LeetCode", config.contact.leetcode],
+              ["Twitter", config.contact.twitter],
+              ["Facebook", config.contact.facebook],
+              ["Instagram", config.contact.instagram],
+            ].filter(([, url]) => url).map(([label, url]) => (
+              <a
+                key={label}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="disable"
+                className="contact-social"
+              >
+                {label} <MdArrowOutward />
+              </a>
+            ))}
           </div>
           <div className="contact-box">
             <h2>
