@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#10131d"/>
+  <rect x="150" y="160" width="600" height="340" rx="30" fill="#f7fbff"/>
+  <path d="M190 160l48-78h424l48 78z" fill="#ffc457"/>
+  <path d="M215 246h470" stroke="#102a3f" stroke-width="18" stroke-linecap="round"/>
+  <path d="M250 340l28 57 63 9-46 44 11 62-56-30-56 30 11-62-46-44 63-9z" fill="#62e4c9"/>
+  <path d="M430 340l28 57 63 9-46 44 11 62-56-30-56 30 11-62-46-44 63-9z" fill="#62e4c9"/>
+  <path d="M610 340l28 57 63 9-46 44 11 62-56-30-56 30 11-62-46-44 63-9z" fill="#62e4c9"/>
+  <text x="92" y="92" fill="#fff" font-family="Arial" font-size="44" font-weight="700">Shop Rating System</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#102a3f"/>
+      <stop offset="1" stop-color="#193d34"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="620" fill="url(#g)"/>
+  <path d="M80 460h740" stroke="#62e4c9" stroke-width="10" stroke-linecap="round" opacity=".5"/>
+  <rect x="170" y="245" width="345" height="170" rx="22" fill="#f7fbff"/>
+  <rect x="515" y="292" width="150" height="123" rx="18" fill="#ffc457"/>
+  <path d="M545 292h70l50 56v20H545z" fill="#ffd98b"/>
+  <circle cx="265" cy="430" r="48" fill="#07111c"/>
+  <circle cx="585" cy="430" r="48" fill="#07111c"/>
+  <circle cx="265" cy="430" r="18" fill="#62e4c9"/>
+  <circle cx="585" cy="430" r="18" fill="#62e4c9"/>
+  <rect x="210" y="280" width="78" height="44" rx="8" fill="#62e4c9"/>
+  <rect x="310" y="280" width="78" height="44" rx="8" fill="#62e4c9"/>
+  <path d="M130 185h170M600 165h170M650 210h90" stroke="#ffc457" stroke-width="16" stroke-linecap="round"/>
+  <text x="90" y="95" fill="#fff" font-family="Arial" font-size="44" font-weight="700">Transport Management</text>
+</svg>

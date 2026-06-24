@@ -1,37 +1,40 @@
 import { Link } from "react-router-dom";
+import { FiArrowLeft } from "react-icons/fi";
 import { config } from "../config";
 import "./MyWorks.css";
 
 const MyWorks = () => {
   return (
-    <div className="myworks-page">
-      <div className="myworks-header">
-        <Link to="/" className="back-button" data-cursor="disable">
-          ← Back to Home
+    <main className="works-page">
+      <header className="works-header">
+        <Link to="/" className="works-back">
+          <FiArrowLeft /> Back home
         </Link>
-        <h1>
-          All <span>Works</span>
-        </h1>
-        <p>A collection of all my projects and creations</p>
-      </div>
+        <p className="works-eyebrow">Project archive</p>
+        <h1>All Works</h1>
+        <p>
+          A focused collection of full-stack, ERP, machine learning, and academic
+          builds from {config.developer.fullName}.
+        </p>
+      </header>
 
-      <div className="myworks-grid">
+      <section className="works-grid" aria-label="All projects">
         {config.projects.map((project, index) => (
-          <div className="myworks-card" key={project.id} data-cursor="disable">
-            <div className="myworks-card-number">0{index + 1}</div>
-            <div className="myworks-card-image">
+          <article className="works-card" key={project.id}>
+            <div className="works-image">
               <img src={project.image} alt={project.title} />
+              <span>{String(index + 1).padStart(2, "0")}</span>
             </div>
-            <div className="myworks-card-info">
-              <h3>{project.title}</h3>
-              <p className="myworks-card-category">{project.category}</p>
-              <p className="myworks-card-description">{project.description}</p>
-              <p className="myworks-card-tech">{project.technologies}</p>
+            <div className="works-content">
+              <p>{project.category}</p>
+              <h2>{project.title}</h2>
+              <span>{project.description}</span>
+              <div>{project.technologies}</div>
             </div>
-          </div>
+          </article>
         ))}
-      </div>
-    </div>
+      </section>
+    </main>
   );
 };
 

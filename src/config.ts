@@ -3,7 +3,7 @@ export const config = {
         name: "Sourabh",
         fullName: "Sourabh Yelpale",
         title: "Software Developer",
-        description: "Software Developer focused on full-stack applications, ERPNext/Frappe solutions, REST APIs, and machine learning projects."
+        description: "Software Developer focused on MERN stack applications, scalable databases, product architecture, AI/ML features, agents, REST APIs, and practical software engineering."
     },
     social: {
         github: "sourabhyelpale",
@@ -12,7 +12,7 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "I am a Computer Science and Engineering student at KIT's College of Engineering, Kolhapur, and a Software Developer Intern at Quantbit Technologies. I build scalable web applications, ERP-based business solutions, REST APIs, admin dashboards, and machine learning features using React, Node.js, Frappe Framework, Python, SQL, and PostgreSQL. I enjoy turning real-world workflows into clean, practical software."
+        description: "I am a Computer Science and Engineering student at KIT's College of Engineering, Kolhapur, and a Software Developer Intern at Quantbit Technologies. I focus on full-stack product development with the MERN stack, database design, backend architecture, clean APIs, admin dashboards, AI/ML features, and agent-based automation. I enjoy converting real-world problems into reliable, scalable, and recruiter-ready software products."
     },
     experiences: [
         {
@@ -32,16 +32,16 @@ export const config = {
         {
             position: "B.Tech in Computer Science and Engineering",
             company: "KIT's College of Engineering, Kolhapur",
-            period: "2022 - Present",
+            period: "2022 - 2026",
             location: "Kolhapur, India",
-            description: "Pursuing Computer Science and Engineering with an 8.23/10 CGPA while building project-based full-stack and machine learning applications.",
+            description: "Pursuing Computer Science and Engineering with an 8.59/10 CGPA while building project-based full-stack, database, core CS, DSA, and machine learning applications.",
             responsibilities: [
                 "Studying core computer science and software engineering",
                 "Building academic and hackathon projects",
                 "Practicing database, web, and machine learning concepts",
                 "Participating in project expos and PBL events"
             ],
-            technologies: ["Java", "JavaScript", "Python", "SQL", "Machine Learning"]
+            technologies: ["Data Structures", "Algorithms", "DBMS", "Operating Systems", "Computer Networks", "OOP", "Java", "JavaScript", "Python", "SQL", "Machine Learning"]
         },
         {
             position: "QuantQuest Hackathon Winner",
@@ -70,6 +70,20 @@ export const config = {
                 "Competed across college-level project events"
             ],
             technologies: ["Project Development", "Innovation", "Documentation", "Demo"]
+        },
+        {
+            position: "3x Project Based Learning Day Winner",
+            company: "KIT's College of Engineering, Kolhapur",
+            period: "2024 - 2025",
+            location: "Kolhapur, India",
+            description: "Three-time winner of Project Based Learning Day organized at KIT's College of Engineering, Kolhapur, for building and presenting practical project-based software solutions.",
+            responsibilities: [
+                "Built project-based software solutions",
+                "Presented technical workflows to evaluators",
+                "Improved projects through feedback and iteration",
+                "Won across multiple PBL Day events"
+            ],
+            technologies: ["Project-Based Learning", "Full Stack", "Presentation", "Problem Solving"]
         },
         {
             position: "Higher Secondary Certificate",
@@ -106,7 +120,7 @@ export const config = {
             title: "Transport Management System",
             category: "ERP / Full Stack",
             technologies: "Frappe Framework, ERPNext, JavaScript, Python, REST APIs",
-            image: "/images/project-1.webp",
+            image: "/images/project-transport.svg",
             description: "A transport management system for fruit and goods transporters. It manages daily targets, vehicle allocation, order tracking, supplier notifications, and billing workflows."
         },
         {
@@ -114,7 +128,7 @@ export const config = {
             title: "BMW - Breaking Mute Walls",
             category: "Machine Learning",
             technologies: "React, Node.js, Machine Learning, OpenCV, CNN",
-            image: "/images/project-2.webp",
+            image: "/images/project-sign-language.svg",
             description: "A gesture-to-text and speech translation system for mute and deaf individuals, built with CNN-based gesture recognition using OpenCV and machine learning techniques."
         },
         {
@@ -122,7 +136,7 @@ export const config = {
             title: "E-Governance Management System",
             category: "Full Stack",
             technologies: "React, Node.js, JavaScript, REST APIs",
-            image: "/images/project-3.webp",
+            image: "/images/project-egovernance.svg",
             description: "A civic issue reporting platform where citizens can submit complaints with images and admins can review, filter, and update issue statuses through secure dashboards."
         },
         {
@@ -130,7 +144,7 @@ export const config = {
             title: "Shop Rating System",
             category: "Full Stack",
             technologies: "React, Node.js, Express, PostgreSQL, REST APIs",
-            image: "/images/project-4.webp",
+            image: "/images/project-shop-rating.svg",
             description: "A web application with a responsive React frontend, secure REST APIs, and PostgreSQL database management for rating and reviewing shops."
         },
         {
@@ -138,7 +152,7 @@ export const config = {
             title: "Learning Management System Workflows",
             category: "ERP / LMS",
             technologies: "Frappe Framework, ERPNext, JavaScript, Python",
-            image: "/images/project-5.webp",
+            image: "/images/project-lms.svg",
             description: "LMS-related development work involving custom workflows, UI development, backend APIs, and scalable application features during the internship at Quantbit Technologies."
         },
         {
@@ -146,7 +160,7 @@ export const config = {
             title: "AI Agent Integrations",
             category: "AI / Automation",
             technologies: "Python, JavaScript, REST APIs, Frappe Framework",
-            image: "/images/phoenix.png",
+            image: "/images/project-ai-agents.svg",
             description: "AI agent integration work focused on connecting intelligent automation features into business applications and internal workflows."
         },
         {
@@ -154,7 +168,7 @@ export const config = {
             title: "Project-Based Learning Builds",
             category: "Academic Projects",
             technologies: "Java, JavaScript, React, Node.js, SQL",
-            image: "/images/placeholder.webp",
+            image: "/images/project-academic.svg",
             description: "A collection of academic project builds that contributed to three Project-Based Learning Day wins at KIT's College of Engineering, Kolhapur."
         },
         {
@@ -162,7 +176,7 @@ export const config = {
             title: "NPTEL Learning",
             category: "Certifications",
             technologies: "Java, Database Management System, SQL",
-            image: "/images/project-1.webp",
+            image: "/images/project-certificates.svg",
             description: "Certified learning through NPTEL courses in Programming in Java and Database Management System, strengthening core software development fundamentals."
         }
     ],
@@ -177,20 +191,103 @@ export const config = {
         instagram: "",
         resume: "/Sourabh_Yelpale_Resume.pdf"
     },
+    platforms: [
+        {
+            name: "LinkedIn",
+            handle: "sourabhyelpale",
+            url: "https://linkedin.com/in/sourabhyelpale"
+        },
+        {
+            name: "GitHub",
+            handle: "sourabhyelpale",
+            url: "https://github.com/sourabhyelpale"
+        },
+        {
+            name: "LeetCode",
+            handle: "sourabhyelpale",
+            url: "https://leetcode.com/u/sourabhyelpale/"
+        }
+    ],
+    education: [
+        {
+            degree: "B.Tech in Computer Science and Engineering",
+            institute: "KIT's College of Engineering, Kolhapur",
+            period: "2022 - 2026",
+            result: "8.59 CGPA",
+            details: "Core computer science, full-stack development, databases, DSA, software engineering, and AI/ML projects.",
+            subjects: ["DSA", "DBMS", "Operating Systems", "Computer Networks", "OOP", "Software Engineering", "Machine Learning"]
+        },
+        {
+            degree: "Higher Secondary Certificate",
+            institute: "New English School Jr. College, Sangola",
+            period: "2021 - 2022",
+            result: "88.33%",
+            details: "Completed HSC with a strong science and mathematics foundation.",
+            subjects: ["Science", "Mathematics", "Computer Fundamentals"]
+        },
+        {
+            degree: "Secondary School Certificate",
+            institute: "New English School Jr. College, Sangola",
+            period: "2019 - 2020",
+            result: "89.80%",
+            details: "Completed SSC with a strong academic base and early interest in technology.",
+            subjects: ["Academics", "Problem Solving", "Discipline"]
+        }
+    ],
+    certifications: [
+        {
+            title: "Programming in Java",
+            issuer: "NPTEL",
+            file: "/certificates/Programming-in-Java.pdf"
+        },
+        {
+            title: "Database Management System",
+            issuer: "NPTEL",
+            file: "/certificates/Data-Base-Management-System.pdf"
+        }
+    ],
+    dsa: {
+        leetcode: "400+",
+        total: "600+"
+    },
     skills: {
         develop: {
-            title: "FULL-STACK",
-            description: "Building practical web applications and APIs",
-            details: "Developing responsive frontends, REST APIs, admin dashboards, and database-driven applications using React, Node.js, Express, JavaScript, SQL, and PostgreSQL.",
-            tools: ["React", "Node.js", "Express.js", "JavaScript", "REST APIs", "PostgreSQL", "SQL", "Git", "GitHub"]
+            title: "SOFTWARE ENGINEER",
+            description: "Designing reliable products from frontend to backend",
+            details: "Building maintainable systems with product thinking, clean architecture, APIs, databases, DSA fundamentals, and scalable engineering practices.",
+            tools: ["DSA", "System Design", "DBMS", "Operating Systems", "Computer Networks", "OOP", "Git", "GitHub"]
         },
         design: {
-            title: "ERP & ML",
-            description: "ERP workflows and intelligent features",
-            details: "Working with Frappe Framework, ERPNext, machine learning, OpenCV, CNN-based gesture recognition, and AI agent integrations for real-world workflow automation.",
-            tools: ["Frappe Framework", "ERPNext", "Python", "Machine Learning", "OpenCV", "CNN", "Java", "Database Management"]
+            title: "MERN STACK",
+            description: "Building full-stack web applications and APIs",
+            details: "Developing responsive frontends, REST APIs, admin dashboards, authentication flows, and database-driven applications using React, Node.js, Express, MongoDB, SQL, and PostgreSQL.",
+            tools: ["React", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "SQL", "REST APIs", "JavaScript", "TypeScript"]
+        },
+        ai: {
+            title: "MACHINE LEARNING",
+            description: "Creating intelligent features and automation",
+            details: "Working with Python, machine learning, OpenCV, CNN-based gesture recognition, AIML workflows, and agent integrations for useful automation.",
+            tools: ["Python", "Machine Learning", "OpenCV", "CNN", "AI Agents", "Data Processing", "Java"]
         }
-    }
+    },
+    skillLogos: [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JavaScript",
+        "TypeScript",
+        "Python",
+        "Java",
+        "SQL",
+        "PostgreSQL",
+        "DBMS",
+        "Machine Learning",
+        "OpenCV",
+        "Git",
+        "GitHub",
+        "DSA"
+    ]
 };
 
 

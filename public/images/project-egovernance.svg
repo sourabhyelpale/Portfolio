@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#0c1522"/>
+  <rect x="120" y="135" width="660" height="390" rx="30" fill="#122a3f" stroke="#62e4c9" stroke-width="5"/>
+  <path d="M450 90l245 118H205z" fill="#ffc457"/>
+  <rect x="225" y="255" width="95" height="205" rx="10" fill="#f7fbff"/>
+  <rect x="405" y="255" width="95" height="205" rx="10" fill="#f7fbff"/>
+  <rect x="585" y="255" width="95" height="205" rx="10" fill="#f7fbff"/>
+  <path d="M250 190h400M250 485h400" stroke="#62e4c9" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="690" cy="158" r="52" fill="#62e4c9"/>
+  <path d="M666 158l17 17 34-42" fill="none" stroke="#07111c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="82" fill="#fff" font-family="Arial" font-size="42" font-weight="700">E-Governance Portal</text>
+</svg>

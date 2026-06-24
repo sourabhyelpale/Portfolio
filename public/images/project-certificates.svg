@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+  <rect width="900" height="620" fill="#0b1520"/>
+  <rect x="220" y="120" width="460" height="380" rx="24" fill="#f7fbff"/>
+  <path d="M290 205h320M290 265h250M290 325h300" stroke="#102a3f" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="575" cy="425" r="58" fill="#ffc457"/>
+  <path d="M548 425l18 19 40-50" fill="none" stroke="#07111c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M535 475l-30 75 70-36 70 36-30-75" fill="#62e4c9"/>
+  <text x="92" y="82" fill="#fff" font-family="Arial" font-size="44" font-weight="700">NPTEL Certifications</text>
+</svg>
